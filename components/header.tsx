@@ -1,8 +1,13 @@
+"use client"
+
 import React from 'react'
 
 const Header = () => {
   return (
-    <div>Header</div>
+    <div>
+        
+        <span className='block' onClick={() =>console.log("salom")}>Home about </span>
+    </div>
   )
 }
 
